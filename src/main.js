@@ -14,12 +14,12 @@ function showState(state) {
 // Static content is ready immediately; no connector or external data is required.
 showState('data');
 
-// The heading uses a CSS theme token. Refresh its computed color when either
-// the OS preference or the platform's data-theme attribute changes.
+// Refresh the computed red theme color when either OS preference or the
+// platform's data-theme attribute changes.
 const heading = document.querySelector('#title');
 function refreshThemeColor() {
     heading.style.color = getComputedStyle(document.documentElement)
-        .getPropertyValue('--brand-blue')
+        .getPropertyValue('--color-destructive')
         .trim();
 }
 refreshThemeColor();
